@@ -1,0 +1,10 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { ArrowLeft } from "lucide-react";
+import { Footer, Header } from "@/components/storefront";
+
+export const metadata: Metadata = { title: "A few things to know", description: "Delivery, returns, WhatsApp ordering and privacy at WISHE CLOSET." };
+
+export default function PoliciesPage() {
+  return <><Header /><main className="policy-page"><Link href="/" className="policy-back"><ArrowLeft size={14} /> BACK TO THE LOVELY THINGS</Link><span className="eyebrow">A FEW THINGS TO KNOW</span><h1>Good to know<span>.</span></h1><p className="policy-intro">We like things to feel easy and kind. Here’s how the little details work.</p><section><h2>Ordering with us</h2><p>When you choose “Order via WhatsApp”, we open a message with the product and delivery details you selected. Sending that message is an order inquiry — it is not a confirmed order, a stock reservation, or a payment. Our team will reply to confirm availability, delivery charges, timing and next steps.</p></section><section><h2>Delivery</h2><p>We deliver across India. Delivery charges and estimated timelines vary by location and will be confirmed with you on WhatsApp before your order is accepted.</p></section><section><h2>Returns & exchanges</h2><p>Unworn, unwashed items with original tags may be requested for return within 7 days of delivery. Please contact us before sending anything back so we can help with the next steps. Custom, altered or final-sale pieces may not be eligible.</p></section><section><h2>Privacy</h2><p>We use the details you share to respond to your request and coordinate a possible delivery. We do not collect payment details on this site. If you create an account, its data is stored securely through Supabase when the store is configured.</p></section><section><h2>Need a hand?</h2><p>Write to <a href="mailto:hello@wishecloset.com">hello@wishecloset.com</a> or <a href="https://wa.me/919876543210">say hello on WhatsApp</a>. We’ll be happy to help.</p></section></main><Footer /></>;
+}
